@@ -1,0 +1,15 @@
+[project]
+name = "local-benchmark"
+version = "0.1.0"
+description = "Local benchmark comparing Daft and Ray Data for document embedding"
+requires-python = ">=3.10"
+dependencies = [
+    "daft",
+    "ray[data]",
+    "pymupdf",
+    "torch",
+    "sentence-transformers",
+    "langchain",
+    "pandas",
+    "pyarrow",
+]
